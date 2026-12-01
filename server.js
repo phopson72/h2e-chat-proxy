@@ -101,7 +101,7 @@ app.post('/chat', async (req, res) => {
   const limited = rateLimited(req);
   if (limited) {
     return res.status(429).json({ error: limited === 'daily'
-      ? 'The assistant is busy right now. Please email info@here2elevate.com or call (317) 499-7349.'
+      ? 'The assistant is busy right now. Please email info@here2elevate.com or call (520) 276-4833.'
       : 'Too many messages in a short time. Please wait a few minutes and try again.' });
   }
   const messages = cleanMessages(req.body && req.body.messages);
